@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+}
+
+.container {
+    display: flex;
+    height: 85vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #000;
+    padding: 20px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #1db954;
+}
+
+.profile h3 {
+    margin-top: 10px;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.song {
+    background: #181818;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+/* Hide radio buttons */
+input[type="radio"] {
+    display: none;
+}
+
+/* Hide all audio */
+audio {
+    display: none;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Show audio when selected */
+input[type="radio"]:checked + label + audio {
+    display: block;
+}
+
+/* Song label */
+label {
+    cursor: pointer;
+    display: block;
+    font-size: 16px;
+}
+
+label:hover {
+    color: #1db954;
+}
+
+/* Footer */
+.footer {
+    height: 15vh;
+    background: #181818;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #b3b3b3;
+}
